@@ -27,9 +27,6 @@ dubbo在原来的基础上设计了以下功能
 5.原始JDK spi不支持 IOC功能，dubbo设计增加了IOC,通过构造函数注入,代码为：wrapperClass.getConstructor(type).newInstance(instance),
 
 
-
-
-
 dubbo spi 的目的：获取一个指定实现类的对象。
 途径：ExtensionLoader.getExtension(String name)
 实现路径：
